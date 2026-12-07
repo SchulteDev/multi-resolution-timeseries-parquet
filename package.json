@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "hyparquet": "1.34.3",
-    "hyparquet-writer": "0.18.5",
+    "hyparquet-writer": "0.18.6",
     "uplot": "1.6.32"
   },
   "devDependencies": {
